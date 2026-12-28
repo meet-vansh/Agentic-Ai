@@ -18,7 +18,7 @@ model=ChatOpenAI(
 )
 
 def editor_node(state : pipelinestate) -> dict :
-    """Stage 1 : cleans up grammer , removes typos ,and refine the tone."""
+    """Stage 1 :Cleans up grammer , removes typos ,and refine the tone."""
     print("--- [Stage 1] Executing Editor Node ---")
 
     prompt = (
